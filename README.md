@@ -1,6 +1,6 @@
 # Portfolio Project — Setup Log
 
-**Candidate:** Virna Rania  
+**Candidate:** Virna Rania Insyira  
 **Repository:** [GitHub link — add your repo URL after push]
 
 This document records the tools installed and steps completed for the first stage of the portfolio selection process.
@@ -49,11 +49,9 @@ This document records the tools installed and steps completed for the first stag
 
 ## Issues Encountered & How I Solved Them
 
-<!-- Personalize this section with your real experience. Examples below — delete what doesn't apply and edit the rest. -->
-
-### Finding the right extensions
-**Issue:** Several similarly named extensions appear when searching in the Cursor marketplace.  
-**Solution:** Matched the extension names exactly to the instructions ("Claude Code" and "Codex"), verified publisher/ratings, then installed and logged in to each one.
+### Finding out how to add the extensions
+**Issue:** The interface when starting Cursor is different with the tutorial on YouTube about adding the extensions.  
+**Solution:** I asked ChatGPT to explain the interface and features of Cursor. I tried to figure it out by exploring the interface, clicking on the editor window, and starting the workspace editor.
 
 ### Connecting a local folder to GitHub
 **Issue:** After creating the repo on GitHub, the local folder was not yet linked as a Git repository.  
@@ -62,13 +60,6 @@ This document records the tools installed and steps completed for the first stag
 ### Git authentication when pushing
 **Issue:** `git push` may fail if GitHub credentials are not configured.  
 **Solution:** Used GitHub's recommended sign-in flow (browser / personal access token / GitHub CLI) and verified the remote URL points to the correct repository.
-
----
-
-## Next Steps
-
-- [ ] Commit and push this README to GitHub (Step 7)
-- [ ] Reply to the selection email with the link to this README on GitHub (Step 8)
 
 ---
 
